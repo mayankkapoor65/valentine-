@@ -144,7 +144,7 @@ const FlirtySection = () => {
       </div>
       <div class="credits text-white text-center mt-4">
         <p>
-          Credits: <a href="https://github.com/souvik8426" target="_blank" rel="noopener noreferrer">Mayank kapoor</a>
+          Credits: <a href="https://github.com/mayankKapoor65" target="_blank" rel="noopener noreferrer">Mayank kapoor</a>
         </p>
       </div>
     </section>
